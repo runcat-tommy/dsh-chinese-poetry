@@ -5,6 +5,19 @@ All notable changes to **dsh-chinese-poetry** are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.0] - 2026-12-28
+
+### 发布
+
+- npm: `dsh-chinese-poetry@3.0.0`
+- GitHub: https://github.com/runcat-tommy/dsh-chinese-poetry
+
+### 变更
+
+- **适配 DeepSeek Harness 0.4.0-rc.1**：`engines.dsh` 升至 `^0.4.0-rc.1`，DSH peers 同步到 0.4 线；本版本不再声明兼容 0.3.x 及更早版本。
+- 客户端信息展示/样式/会话视图沿用 React 19.3 宿主，未使用 0.4 移除的事件布尔参数、timer 等服务或取消的滚动属性。
+- 已通过本仓库的测试/构建与当前 0.4.0-rc.1 宿主的实际安装加载验证。
+
 ## [2.0.0] - 2026-12-23
 
 ### 发布

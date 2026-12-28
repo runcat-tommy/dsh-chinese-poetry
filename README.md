@@ -5,7 +5,7 @@ DeepSeek Harness Web 的**免 token 诗词查询插件**：在会话页头新增
 - 数据源：免费公共 API [诗泉 poetry.palemoky.com](https://poetry.palemoky.com/)（37 万首诗词，**无需注册、无需 API Key**，CORS 全开）
 - AI 解读 / 关联典故：透传给 **dsh 自己的会话**，消耗你已有的模型配额，无需额外申请任何模型 Key
 - 纯本地数据（收藏 / 历史 / 缓存），不建任何后端
-- 要求：DeepSeek Harness **0.3.0-rc.4 或更新版本**（`engines.dsh: ^0.3.0-rc.4`；已在 0.3.0-rc.4 上实测）
+- 要求：DeepSeek Harness **0.4.0-rc.1 或更新版本**（`engines.dsh: ^0.4.0-rc.1`；已在 0.4.0-rc.1 上实测）
 
 English: [README.en.md](README.en.md)
 

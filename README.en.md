@@ -5,7 +5,7 @@ A **token-free Chinese classical poetry plugin** for DeepSeek Harness Web: adds 
 - Data source: the free public API [诗泉 poetry.palemoky.com](https://poetry.palemoky.com/) (370k+ poems, **no registration, no API key**, CORS open)
 - AI explanation / allusions: forwarded to **your own DSH session** — uses the model quota you already have, no extra model key needed
 - All user data (favorites / history / cache) stays local; no backend is deployed
-- Requires: DeepSeek Harness **0.3.0-rc.4 or newer** (`engines.dsh: ^0.3.0-rc.4`; verified on 0.3.0-rc.4)
+- Requires: DeepSeek Harness **0.4.0-rc.1 or newer** (`engines.dsh: ^0.4.0-rc.1`; verified on 0.4.0-rc.1)
 
 中文: [README.md](README.md)
 
